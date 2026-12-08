@@ -88,7 +88,7 @@ The trade-off is that statutory rates change. The rates need a review before eac
 - There is no public demo account. Access is provisioned per client organisation.
 - Payroll rates need to be reviewed before each cycle.
 - The marketing site and the application share one codebase, which keeps deployment simple but couples public and internal routes.
-- The screenshots use the seeded demo client. The public home page uses a product mock, not live customer data.
+- The screenshots use the seeded demo client; names and phone numbers are synthetic.
 
 ## Source and contact
 

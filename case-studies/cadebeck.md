@@ -26,23 +26,23 @@ Cadebeck puts the employee record, the organisation structure, attendance, leave
 
 ## Screenshots
 
-![Cadebeck public home page](assets/cadebeck/home.png)
+![Cadebeck public home page](../assets/cadebeck/home.png)
 
 *The public home page. The dashboard card is a product mock, not live customer data.*
 
-![Cadebeck features page](assets/cadebeck/features.png)
+![Cadebeck features page](../assets/cadebeck/features.png)
 
 *The public feature page, which mirrors the modules in the application.*
 
-![Employee list](assets/cadebeck/employees.png)
+![Employee list](../assets/cadebeck/employees.png)
 
 *The employee list in the seeded demo client. Names, emails and phone numbers are synthetic.*
 
-![Departments](assets/cadebeck/departments.png)
+![Departments](../assets/cadebeck/departments.png)
 
 *Branches and departments in the demo client.*
 
-![Staff sign-in](assets/cadebeck/login.png)
+![Staff sign-in](../assets/cadebeck/login.png)
 
 *Staff sign-in.*
 

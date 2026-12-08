@@ -1,6 +1,6 @@
 # Selected work
 
-Case studies for commercial and client projects where the source code is private. The screenshots are from the working applications. No client data, credentials or private source is included.
+Case studies for commercial and client projects. Some source is private; some is public. The screenshots are from the working applications, using demo data where the product needs a tenant. No client data, credentials or private source is included.
 
 ## MaliManager
 
@@ -9,6 +9,14 @@ A multi-tenant property, unit and land management SaaS for Kenyan landlords and 
 ![MaliManager overview](assets/mali-manager/overview.png)
 
 [Read the MaliManager case study](case-studies/mali-manager.md)
+
+## Cadebeck HRM
+
+Live HR, attendance, leave and payroll software for small and mid-sized organisations.
+
+![Cadebeck features page](assets/cadebeck/features.png)
+
+[Read the Cadebeck case study](case-studies/cadebeck.md)
 
 ## Imarisha Dada
 

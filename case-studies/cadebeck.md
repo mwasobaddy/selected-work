@@ -26,10 +26,6 @@ Cadebeck puts the employee record, the organisation structure, attendance, leave
 
 ## Screenshots
 
-![Cadebeck public home page](../assets/cadebeck/home.png)
-
-*The public home page. The dashboard card is a product mock, not live customer data.*
-
 ![Cadebeck features page](../assets/cadebeck/features.png)
 
 *The public feature page, which mirrors the modules in the application.*

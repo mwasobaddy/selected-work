@@ -18,6 +18,14 @@ Live HR, attendance, leave and payroll software for small and mid-sized organisa
 
 [Read the Cadebeck case study](case-studies/cadebeck.md)
 
+## Pelek Properties
+
+A property website and management platform for a Nairobi real estate agency. The client domain is offline while the certificate is renewed.
+
+![Pelek Properties listing grid](assets/pelek/properties.png)
+
+[Read the Pelek Properties case study](case-studies/pelek-properties.md)
+
 ## Imarisha Dada
 
 The live website and admin platform for a community organisation supporting girls in Kibera.

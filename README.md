@@ -2,6 +2,14 @@
 
 Case studies for commercial and client projects. Some source is private; some is public. The screenshots are from the working applications, using demo data where the product needs a tenant. No client data, credentials or private source is included.
 
+## KeNHAVATE
+
+KeNHA's idea and innovation platform. Staff submit ideas, reviewers classify and score them, and the best ideas move into collaboration, change requests and intellectual property protection.
+
+![KeNHAVATE home page](assets/kenhavate/home.png)
+
+[Read the KeNHAVATE case study](case-studies/kenhavate.md)
+
 ## MaliManager
 
 A multi-tenant property, unit and land management SaaS for Kenyan landlords and agencies. In development, with a pilot planned for January 2027.

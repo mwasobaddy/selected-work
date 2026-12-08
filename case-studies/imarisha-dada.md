@@ -16,7 +16,7 @@ The content also had to be honest. The organisation was early, and it did not wa
 
 - **Public site.** Programmes, impact, stories, news, annual report, team, partners, FAQs, contact, volunteer sign-up and transparency pages.
 - **Admin platform.** Content management for posts, stories, team, partners, FAQs, thematic areas and page sections.
-- **Donations.** A server-validated donation intent, a pending donation record, and a payment adapter with M-Pesa, card and bank rails behind one interface.
+- **Donations.** A server-validated donation intent, a pending donation record, and a payment adapter interface for M-Pesa, card and bank rails. The mock adapter is development-only; production refuses to pretend a charge succeeded.
 - **M-Pesa callback.** Signature verification, idempotency on the provider event and reference, and a ledger write that does not trust the client.
 - **Roles and access.** Invite-based staff onboarding, role-scoped admin access and Supabase row-level security.
 - **Transparency.** Financial records, donation statistics and a public page that states what the organisation has not yet put in place.
@@ -58,7 +58,7 @@ flowchart LR
 
 The easiest way to ship a donation page is to show a thank-you screen and sort the money out later. This code does the opposite. If no adapter can complete a charge, the page says payments are not configured instead of accepting a donation it cannot process.
 
-The payment adapter is an interface with mock, Daraja and Stripe implementations behind it. The rest of the app does not know which rail is active, so switching from mock to live is a credentials and adapter change, not a rewrite of the donation flow.
+The payment adapter is an interface. The mock adapter is allowed only in development, and the production adapter refuses to complete a charge until a real provider is configured. Adding Daraja or Stripe later is an adapter implementation, not a rewrite of the donation flow.
 
 ### 2. The server decides the amount
 

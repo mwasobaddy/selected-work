@@ -1,0 +1,36 @@
+# Selected work
+
+Case studies for commercial and client projects where the source code is private. The screenshots are from the working applications. No client data, credentials or private source is included.
+
+## MaliManager
+
+A multi-tenant property, unit and land management SaaS for Kenyan landlords and agencies. In development, with a pilot planned for January 2027.
+
+![MaliManager overview](assets/mali-manager/overview.png)
+
+[Read the MaliManager case study](case-studies/mali-manager.md)
+
+## Imarisha Dada
+
+The live website and admin platform for a community organisation supporting girls in Kibera.
+
+![Imarisha Dada home page](assets/imarisha-dada/home.png)
+
+[Read the Imarisha Dada case study](case-studies/imarisha-dada.md)
+
+## More code
+
+- [invoice_app](https://github.com/mwasobaddy/invoice_app): full-stack invoicing and budget tracking with Next.js, Prisma and PostgreSQL.
+- [xeraki](https://github.com/mwasobaddy/xeraki): the Xeraki studio site, built with Next.js and TypeScript.
+
+## Contact
+
+- Email: kelvinramsiel@gmail.com
+- LinkedIn: [linkedin.com/in/kelvin-mwangi-wanjohi](https://www.linkedin.com/in/kelvin-mwangi-wanjohi)
+- GitHub: [github.com/mwasobaddy](https://github.com/mwasobaddy)
+
+Open to full-time software engineering roles in Nairobi or remote.
+
+---
+
+© Kelvin Mwangi Wanjohi. All rights reserved.
